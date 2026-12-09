@@ -1,5 +1,4 @@
-const SpeechRecognition =
-  window.SpeechRecognition || window.webkitSpeechRecognition;
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 
 // Mapa de comandos de voz para cambiar de página
 const COMANDOS_PAGINAS = [
